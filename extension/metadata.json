@@ -1,0 +1,16 @@
+{
+  "name": "Czech Air Quality",
+  "uuid": "gnome-czech-air-quality@chkndrp.github.com",
+  "description": "A gnome extension to show current czech air quality index on the top bar",
+  "url": "https://github.com/chkndrp/gnome-czech-air-quality",
+  "donations": {
+    "github": "chkndrp",
+    "kofi": "chkndrp"
+  },
+  "shell-version": [
+    "49", "50", "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.gnome-czech-air-quality",
+  "version-name": "1.0",
+  "version": 10
+}

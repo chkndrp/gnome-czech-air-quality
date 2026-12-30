@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-czech-air-quality" path="/org/gnome/shell/extensions/air-quality/">
+    <key name="city-name" type="s">
+      <default>'Prague'</default>
+      <summary>City or town</summary>
+      <description>City or town used to find the nearest CHMI station in Czechia.</description>
+    </key>
+    <key name="automatic-location" type="b">
+      <default>true</default>
+      <summary>Determine location automatically</summary>
+      <description>Requires GeoClue and enabled system Location Services.</description>
+    </key>
+    <key name="region-filter" type="s">
+      <default>''</default>
+      <summary>Region filter</summary>
+      <description>Optional region filter, available in automatic and manual location modes.</description>
+    </key>
+    <key name="auto-load" type="b">
+      <default>true</default>
+      <summary>Refresh data automatically</summary>
+      <description>Load on startup and refresh at the selected interval.</description>
+    </key>
+    <key name="nominatim-timeout-seconds" type="i">
+      <default>10</default>
+      <range min="1" max="120"/>
+      <summary>Nominatim request timeout</summary>
+      <description>Maximum wait in seconds for manual city lookup.</description>
+    </key>
+    <key name="request-timeout-seconds" type="i">
+      <default>20</default>
+      <range min="1" max="120"/>
+      <summary>CHMI request timeout</summary>
+      <description>Maximum wait in seconds for each data file.</description>
+    </key>
+    <key name="disable-caching" type="b">
+      <default>false</default>
+      <summary>Disable data caching</summary>
+      <description>Always download fresh CHMI data and do not use cache.</description>
+    </key>
+    <key name="refresh-interval-minutes" type="i">
+      <default>15</default>
+      <range min="5" max="120"/>
+      <summary>Refresh interval</summary>
+      <description>Minutes between automatic updates.</description>
+    </key>
+    <key name="neighbor-station-limit" type="i">
+      <default>10</default>
+      <range min="1" max="20"/>
+      <summary>Nearby stations</summary>
+      <description>Maximum stations used to fill missing pollutants.</description>
+    </key>
+    <key name="show-pollutants" type="b">
+      <default>true</default>
+      <summary>Show pollutant readings</summary>
+      <description>For more detailed overview.</description>
+    </key>
+    <key name="show-panel-index" type="b">
+      <default>true</default>
+      <summary>Show EAQI number in panel</summary>
+      <description>When off, show the air quality translation instead.</description>
+    </key>
+    <key name="icon-style" type="s">
+      <choices>
+        <choice value="adwaita"/>
+        <choice value="legacy"/>
+      </choices>
+      <default>'adwaita'</default>
+      <summary>Panel icon style</summary>
+      <description>Choose bundled Adwaita or legacy icons.</description>
+    </key>
+  </schema>
+</schemalist>
